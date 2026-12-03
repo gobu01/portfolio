@@ -32,7 +32,7 @@
                 <a href="#certifications" class="nav-link">Certifications</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
-            <button id="mobile-menu-button" class="md:hidden focus:outline-none text-slate-300">
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none text-slate-300 p-2.5">
                 <i class="ri-menu-line text-2xl"></i>
             </button>
         </div>
@@ -76,10 +76,12 @@
                     <!-- Right Hero Animation -->
                     <div class="lg:col-span-5 flex justify-center lg:justify-end">
                         <div class="relative w-80 h-80 sm:w-96 sm:h-96 md:w-96 md:h-96 lg:w-[440px] lg:h-[440px] xl:w-[500px] xl:h-[500px] hero-visual-container" role="img" aria-label="Animated orbit with HTML, CSS, JavaScript, React, Python, Node.js, Git, and Docker">
-                            <div class="hero-orbit hero-orbit-outer" aria-hidden="true"></div>
-                            <div class="hero-orbit hero-orbit-inner" aria-hidden="true"></div>
-                            <div class="hero-core" aria-hidden="true">
-                                <i class="ri-code-s-slash-line text-6xl md:text-7xl text-sky-200"></i>
+                            <div class="hero-orbit-window" aria-hidden="true">
+                                <div class="hero-orbit hero-orbit-outer"></div>
+                                <div class="hero-orbit hero-orbit-inner"></div>
+                                <div class="hero-core">
+                                    <i class="ri-code-s-slash-line text-6xl md:text-7xl text-sky-200"></i>
+                                </div>
                             </div>
                             <span class="tech-float tech-html" aria-hidden="true">
                                 <svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 2h18l-1.6 17L12 22l-7.4-3L3 2z"/><path fill="#0f172a" d="M7 5h10l-.2 2H9.2l.2 2h7.4l-.7 7-4.1 1.5L8 16l-.3-3h2l.2 1.6 2.1.7 2.1-.7.3-3.5h-7L7 5z"/></svg>
@@ -279,7 +281,7 @@ If you're seeking a dedicated and passionate web developer, I'm eager to collabo
         <section id="contact" class="section-padding">
             <div class="container mx-auto px-6">
                 <h2 class="section-title">Contact Information</h2>
-                <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+                <div class="max-w-4xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
                     <!-- Contact Form -->
                    <div>
                         <h3 class="text-2xl font-bold text-slate-100 mb-6">Send a Message</h3>
@@ -361,7 +363,7 @@ If you're seeking a dedicated and passionate web developer, I'm eager to collabo
     <div id="certificate-modal" class="fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center p-4 z-[999] hidden">
         <div class="bg-slate-800 p-2 rounded-lg max-w-4xl max-h-[90vh] relative shadow-2xl shadow-sky-500/20">
             <img id="modal-img" src="" alt="Certificate" class="object-contain max-w-full max-h-[85vh] rounded-md">
-            <button id="modal-close-button" class="absolute -top-4 -right-4 text-slate-300 bg-slate-800 rounded-full h-10 w-10 flex items-center justify-center hover:bg-sky-400 hover:text-slate-900 transition-colors text-2xl leading-none">&times;</button>
+            <button id="modal-close-button" class="absolute top-3 right-3 z-10 text-slate-300 bg-slate-800 rounded-full h-10 w-10 flex items-center justify-center hover:bg-sky-400 hover:text-slate-900 transition-colors text-2xl leading-none">&times;</button>
         </div>
     </div>
 

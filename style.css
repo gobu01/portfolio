@@ -206,6 +206,13 @@ body {
     animation: hero-float 6s ease-in-out infinite;
 }
 
+.hero-orbit-window {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
 .hero-orbit {
     position: absolute;
     inset: 0;
