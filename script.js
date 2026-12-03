@@ -66,19 +66,21 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     // Download HTML Source Code
-    downloadHtmlLink.addEventListener('click', (e) => {
-        e.preventDefault();
-        const htmlContent = document.documentElement.outerHTML;
-        const blob = new Blob([htmlContent], { type: 'text/html' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'index.html';
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-        URL.revokeObjectURL(url);
-    });
+    if (downloadHtmlLink) {
+        downloadHtmlLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            const htmlContent = document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        });
+    }
 
     // --- NEW: Scroll Animations ---
     const faders = document.querySelectorAll('.section-padding');
