@@ -1,79 +1,79 @@
-GOBU - Full-Stack Developer Portfolio
-This is the official repository for my personal portfolio website. It is a fully responsive, single-page application designed to showcase my skills, projects, and certifications as a Full-Stack Developer. The website features a modern, futuristic design with glassmorphism effects and vibrant neon accents.
+# Personal Portfolio Website
 
-Live Demo <-- Replace with your actual deployment link!
+A responsive personal portfolio website showcasing my skills, projects, technical interests, and development journey. Built to provide a clean and user-friendly experience across desktop, tablet, and mobile devices.
 
-✨ Features
-Sleek & Modern UI: A futuristic dark theme with glassmorphism and neon glow effects.
+## 🌐 Live Demo
 
-Fully Responsive: Optimized for a seamless experience on all devices, from mobile phones to desktops.
+[View My Portfolio](https://gobu-portfolio.web.app)
 
-Interactive Sections: Smooth-scrolling navigation for easy access to all sections:
+## 🚀 Features
 
-Home: A hero section with a brief introduction and call-to-action buttons.
+- **Responsive Design:** Works smoothly across desktops, tablets, and mobile devices.
+- **About Me:** Introduction, background, and career interests.
+- **Skills:** Highlights my technical skills and development knowledge.
+- **Projects:** Showcases my projects with descriptions and relevant links.
+- **Contact Section:** Provides ways to connect with me.
+- **Modern UI:** Clean layout with an intuitive user experience.
 
-About Me: A personal summary of my background and passion for development.
+## 🛠️ Technologies Used
 
-Technical Skills: A categorized overview of my technical expertise.
+- HTML5
+- CSS3
+- JavaScript
+- Firebase Hosting
+- Git and GitHub
 
-Projects: A grid showcasing my key projects with links to live demos and source code.
+## 📂 Project Structure
 
-Certifications: A list of my professional certifications with download links.
+```text
+portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── src/
+│   ├── certificates/
+│   ├── profile/
+│   ├── Project/
+│   └── Resume/
+│
+├── firebase.json
+├── .firebaserc
+└── README.md
+```
 
-Contact: A clear and direct way to get in touch.
+## 💻 Run Locally
 
-Source Code Download: A convenient feature in the footer to download the HTML, CSS, and JavaScript files.
+1. Clone the repository:
 
-Animated Elements: Subtle animations and hover effects for an engaging user experience.
+   ```bash
+   git clone https://github.com/gobu01/portfolio.git
+   ```
 
-🛠️ Technologies Used
-This project was built from scratch using the following technologies:
+2. Navigate to the project folder:
 
-HTML5: For the structure and content of the website.
+   ```bash
+   cd portfolio
+   ```
 
-CSS3: For custom styling, animations, and the glassmorphism/neon effects.
+3. Open `index.html` in your browser.
 
-Tailwind CSS: A utility-first CSS framework for rapid UI development and responsive design.
+   Alternatively, use the **Live Server** extension in VS Code.
 
-JavaScript (ES6+): For DOM manipulation, interactive features like the mobile menu, and active link highlighting on scroll.
+## 🚀 Deployment
 
-Remixicon: For clean and consistent icons.
+This portfolio is hosted using Firebase Hosting.
 
-Google Fonts: For the 'Inter' typeface.
+The project is integrated with **GitHub Actions** for automatic deployment.
 
-🚀 Getting Started
-To run this project locally, simply download or clone the repository and open the index.html file in your web browser.
+Whenever changes are pushed to the `main` branch, GitHub Actions triggers the deployment workflow and updates the live website after a successful run.
 
-# Clone the repository
-git clone [https://github.com/gobu01/Portfolio]
+## 📬 Connect With Me
 
-# Navigate to the project directory
-cd your-repo-name
+- **GitHub:** [github.com/gobu01](https://github.com/gobu01)
+- **Portfolio:** [gobu-portfolio.web.app](https://gobu-portfolio.web.app)
 
-# Open index.html in your browser
-# (You can usually do this by double-clicking the file)
+---
 
-No special installations or build steps are required.
-
-⚙️ Customization
-You can easily customize this portfolio to make it your own:
-
-Content: Open index.html and edit the text in the different sections (About, Skills, Projects, etc.).
-
-Images: Replace placeholder image URLs from https://placehold.co/... with your own images.
-
-Resume: Add your resume PDF to the project folder and update the link in the "Download Resume" button.
-
-Certificates: Upload your certificate PDFs to a hosting service (like Google Drive, Dropbox, or your own web hosting) to get public links. Replace the REPLACE_WITH_PUBLIC_LINK_TO_YOUR_PDF placeholders in the Certifications section with your actual links.
-
-Social Links: Update the href attributes for the GitHub, LinkedIn, and email links with your personal URLs.
-
-Styling: Modify colors, fonts, and other styles in the style.css file.
-
-📝 License
-This project is licensed under the MIT License. See the LICENSE file for details.
-
-📫 Contact
-Gobu M - mgobu413@gmail.com
-
-Project Link: https://github.com/gobu01/Portfolio
+⭐ If you find this project interesting, feel free to explore the repository!
